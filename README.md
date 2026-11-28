@@ -5,6 +5,7 @@ O conteúdo estático está em `dist/`.
 - `/` abre o cartão institucional da Cuesta.
 - `/christiane-jacomossi/` abre o cartão da Christiane Jacomossi.
 - `/claudia-lofredo/` abre o cartão da Cláudia Lofredo.
+- `/silvana-dos-santos/` abre o cartão da Silvana dos Santos.
 
 ## Visualizar localmente
 
