@@ -1,6 +1,10 @@
-# Cartão digital da Christiane Jacomossi
+# Cartões digitais da Cuesta Prime Brokers
 
-Cartão de visita digital da Cuesta Prime Brokers. O HTML e os arquivos de imagem estão em `dist/`.
+O conteúdo estático está em `dist/`.
+
+- `/` abre o cartão institucional da Cuesta.
+- `/christiane-jacomossi/` abre o cartão da Christiane Jacomossi.
+- `/claudia-lofredo/` abre o cartão da Cláudia Lofredo.
 
 ## Visualizar localmente
 
